@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+        }
+
+        nav {
+            color: red;
+            background-color: black;
+            padding: 0.4em;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 1em;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        header {
+            background-color: white;
+            padding: 2em 1em;
+            text-align: center;
+        }
+
+       
+        header img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid black;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+            margin-top: 1em;
+        }
+
+        section {
+            padding: 2em;
+        }
+
+        #About {
+            background-color: #a0f0f0;
+        }
+
+        #Contact {
+            background-color: #70d670;
+        }
+
+        #Project {
+            background-color: #4d8ef7;
+            color: white;
+        }
+
+        form input,
+        form textarea {
+            width: 100%;
+            padding: 1em;
+            margin: 0.3em 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        form button {
+            padding: 1em 2em;
+            background-color: black;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        form button:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li><a href="#About">About</a></li>
+            <li><a href="#Contact">Contact</a></li>
+            <li><a href="#Project">Projects</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>My Name is Haile</h1>
+        <p>I'm a Front-End Developer</p>
+        <img src="images/haile.jpg"  alt="Haile's Photo">
+    </header>
+
+    <section id="About">
+        <h2>About Me</h2>
+        <p>My name is Haile Yilma. I'm a Computer Science student passionate about web development and technology.</p>
+    </section>
+
+    <section id="Contact">
+        <h2>Contact Me</h2>
+        <form action="#" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <section id="Project">
+        <h2>My Projects</h2>
+        <ul>
+            <li><strong>Portfolio Website:</strong> A responsive site built using HTML, CSS, and JavaScript.</li>
+            <li><strong>Programming Languages:</strong> C++, Java, JavaScript, Python, and C#.</li>
+            <li><strong>Mobile Applications:</strong> Using C#</li>
+            <li><strong>Desktop Applications:</strong> C++, C#</li>
+        </ul>
+    </section>
+</body>
+
+</html>
